@@ -1,19 +1,19 @@
 "use client";
 
-import React, { useRef, useEffect, useState } from 'react';
+import React, { useRef, useEffect } from 'react';
 import * as THREE from 'three';
-import { GLTFLoader } from 'three/examples/jsm/loaders/GLTFLoader.js';
-import { ProductType } from './Catalog';
+// import { GLTFLoader } from 'three/examples/jsm/loaders/GLTFLoader.js';
+// import { ProductType } from './Catalog';
 
 
-interface PreviewProps {
-    selectedProduct: ProductType | null;
-}
+// interface PreviewProps {
+//     selectedProduct: ProductType | null;
+// }
 
-const Preview = ({ selectedProduct }: PreviewProps) => {
+const Preview = () => {
     const mountRef = useRef<HTMLDivElement | null>(null);
     
-    const [loading, setLoading] = useState<boolean>(true);
+    // const [loading, setLoading] = useState<boolean>(true);
 
     useEffect(() => {
         const mount = mountRef.current;

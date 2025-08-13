@@ -1,5 +1,6 @@
 "use client"
 
+import Image from 'next/image';
 import React, { createContext, useContext, useEffect, useState } from 'react'
 import toast from 'react-hot-toast';
 import { FaMinus, FaPlus, FaTrash } from 'react-icons/fa';
@@ -49,7 +50,7 @@ const CartProduct = ({imgSrc, title, price, quantity, onAdd, onRemove, onDelete}
       <div className='h-32 flex flex-row justify-between pr-3 md:pr-8  bg-stone-950 rounded-xl'>
 
       <div className='flex flex-row gap-4 md:gap-8'>
-        <img src={imgSrc} alt="product" width={128} height={128} className='rounded-xl'/>
+        <Image src={imgSrc} alt="product" width={128} height={128} className='rounded-xl'/>
 
         <div className='flex flex-col justify-between px-4 py-6 text-slate-200'>
           <h3 className='text-lg font-semibold'>{title}</h3>
